@@ -219,7 +219,7 @@ arguments:
 * `category` a json key (only for "multiline" and "stackedbar")
 * `temporal` when "label" is a date (for "line" and "multiline")
 
-see https://serea.deno.dev for more options by chart type
+see https://serea-site.anders.deno.net for more options by chart type
 
 with a ndjson like:
 
