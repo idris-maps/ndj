@@ -1,0 +1,1 @@
+deno bundle main.js > csv.js
